@@ -1,0 +1,28 @@
+.ticket-card {
+    max-width: 850px;
+    margin: auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.ticket-card h2 {
+    font-weight: bold;
+}
+
+.ticket-card p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.ticket-card img {
+    border: 5px solid #f1f1f1;
+    border-radius: 10px;
+    padding: 10px;
+    background: white;
+}
+
+.ticket-card button {
+    min-width: 180px;
+}

@@ -1,0 +1,56 @@
+.seat-map {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.seat {
+    width: 80px;
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background: #28a745;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.seat:hover {
+    transform: scale(1.08);
+}
+
+.booked {
+    background: #dc3545;
+    cursor: not-allowed;
+}
+
+.selected {
+    background: #0d6efd;
+}
+
+.legend span {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    border-radius: 4px;
+}
+
+.available-box {
+    background: #28a745;
+}
+
+.booked-box {
+    background: #dc3545;
+}
+
+.selected-box {
+    background: #0d6efd;
+}
+
+.seat-info {
+    text-align: center;
+}
